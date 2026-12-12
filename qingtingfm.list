@@ -1,0 +1,9 @@
+DOMAIN-SUFFIX,ad-cdn.qingting.fm,REJECT
+DOMAIN-SUFFIX,ad-cdn.qtfm.cn,REJECT
+DOMAIN-SUFFIX,ad.qingting.fm,REJECT
+DOMAIN-SUFFIX,ad.qtfm.cn,REJECT
+DOMAIN-SUFFIX,adlaunch.qingting.fm,REJECT
+DOMAIN-SUFFIX,adlaunch.qtfm.cn,REJECT
+DOMAIN-SUFFIX,qingting.fm
+DOMAIN-SUFFIX,qingtingfm.com
+DOMAIN-SUFFIX,qtfm.cn
